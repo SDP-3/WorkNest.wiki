@@ -5,7 +5,7 @@ This page is our proof of daily standups. We will add a new entry every day.
 ---
 ### Date: 2025-11-10 (Monday)
 
-* ** Md Nasif Al Islam :**
+* **[Md Nasif Al Islam]:**
     * **Yesterday:** Finished setting up the Firebase connection for the project.
     * **Today:** Starting the backend work for the admin panel
     * **Blockers:** None.
