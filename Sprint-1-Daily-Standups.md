@@ -13,10 +13,10 @@ This page is our proof of daily standups. We will add a new entry every day.
     * **Yesterday:** Finished setting up the Firebase connection for the project.
     * **Today:** None.
     * **Blockers:** None.
-* **[Teammate 2 Name]:**
-    * **Yesterday:** ...
-    * **Today:** ...
-    * **Blockers:** ...
+* **[Radia Afrin Rimpy]:**
+    * **Yesterday:** Finished setting up the Firebase connection for the project.
+    * **Today:** Starting the backend work for the real time chat system 
+    * **Blockers:** No extension for debugging JSON with comments
 
 ---
 ### Date: 2025-11-11 (Tuesday)
