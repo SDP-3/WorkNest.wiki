@@ -17,7 +17,10 @@ This page is our proof of daily standups. We will add a new entry every day.
     * **Yesterday:** Finished setting up the Firebase connection for the project.
     * **Today:** Starting the backend work for the real time chat system 
     * **Blockers:** No extension for debugging JSON with comments
-
+* **[Salat Mahmud Chowdhury]:**
+    * **Yesterday:** Finished setting up the Firebase connection for the project.
+    * **Today:** Starting the backend work for the admin panel
+    * **Blockers:** None.
 ---
 ### Date: 2025-11-11 (Tuesday)
 *(You will fill this out tomorrow)*
@@ -34,7 +37,3 @@ This page is our proof of daily standups. We will add a new entry every day.
     * **Yesterday:** ...
     * **Today:** ...
     * **Blockers:** ...
-* **[Salat Mahmud Chowdhury]:**
-    * **Yesterday:** Finished setting up the Firebase connection for the project.
-    * **Today:** Starting the backend work for the admin panel
-    * **Blockers:** None.
