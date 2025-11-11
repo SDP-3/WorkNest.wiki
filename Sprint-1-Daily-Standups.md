@@ -21,6 +21,11 @@ This page is our proof of daily standups. We will add a new entry every day.
     * **Yesterday:** Finished setting up the Firebase connection for the project.
     * **Today:** Starting the backend work for the admin panel
     * **Blockers:** None.
+* **[Tarif-Ul-Alam]:**
+    * **Yesterday:** Finished setting up the Firebase connection for the project. Also Updated the Trello for backend and Test case & template.
+    * **Today:** Worked on frontend Admin Panel. (New Feature)
+    * **Blockers:** None.
+
 ---
 ### Date: 2025-11-11 (Tuesday)
 *(You will fill this out tomorrow)*
